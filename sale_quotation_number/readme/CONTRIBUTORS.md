@@ -6,3 +6,5 @@
 - Vishnu Vanneri \<<vanneri.odoodev@gmail.com>\>
 - Ruchir Shukla \<<ruchir@bizzappdev.com>\>
 - Dhara Solanki \<<dhara.solanki@initos.com>\>
+- Alpha-Omega Technology GmbH & Co. KG (<https://www.ao-t.de>):
+  - Kay Reer \<<kr@ao-t.de>\>
